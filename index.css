@@ -62,3 +62,19 @@ nav ul li a {
     text-decoration: none;
     font-weight: bold;
 }
+
+.logo{
+    background-color: rgb(10, 8, 8);
+border: 1px solid #110a0a;
+border-radius: 10px;
+padding: 20px;
+max-width: 300px;
+box-shadow: 0 4px 8px #000000;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+justify-content: center;
+}
+
+.logo img:hover {
+    transform: scale(1.05); /* Aumenta un poco el tamaño */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4)
+}
